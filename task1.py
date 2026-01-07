@@ -6,7 +6,7 @@
 # for i in list_a1:
 #     print(type(i))
 
-
+" THis is just a simple exercise that i do to show up everyday"
 def list_cleanup(list_a):
 
     for i in range(0, len(list_a)):
